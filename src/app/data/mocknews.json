@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1",
+    "title": "Breaking: Latest Hindi News Update on Elections",
+    "description": "Top story on national politics in India today.",
+    "image": "https://via.placeholder.com/400x200?text=Breaking+News",
+    "date": "2025-11-29",
+    "category": "national",
+    "content": "This is the full detailed content of the breaking news article. It covers all aspects of the story..."
+  },
+  {
+    "id": "2",
+    "title": "India vs Australia Cricket Match Preview",
+    "description": "Exciting updates from the world of cricket.",
+    "image": "https://via.placeholder.com/400x200?text=Cricket",
+    "date": "2025-11-29",
+    "category": "cricket",
+    "content": "Detailed match analysis and player stats..."
+  },
+  {
+    "id": "3",
+    "title": "Bollywood Entertainment Buzz",
+    "description": "Latest gossip from the film industry.",
+    "image": "https://via.placeholder.com/400x200?text=Entertainment",
+    "date": "2025-11-29",
+    "category": "entertainment",
+    "content": "Interviews and behind-the-scenes stories..."
+  },
+  {
+    "id": "4",
+    "title": "Business News: Stock Market Update",
+    "description": "Key economic developments in India.",
+    "image": "https://via.placeholder.com/400x200?text=Business",
+    "date": "2025-11-29",
+    "category": "business",
+    "content": "Market trends and expert opinions..."
+  },
+  {
+    "id": "5",
+    "title": "Astrology Horoscope for Today",
+    "description": "Daily predictions for all zodiac signs.",
+    "image": "https://via.placeholder.com/400x200?text=Astrology",
+    "date": "2025-11-29",
+    "category": "astrology",
+    "content": "Personalized advice based on stars..."
+  }
+]
